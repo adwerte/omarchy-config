@@ -1,6 +1,6 @@
 [general]
 
-working_directory = "D:\\Users\\vikin\\Documents\\Code"
+working_directory = "C:/Users/aroosmalen/Documents/Code"
 import = [
   "./kanagawa_wave.toml"
 ]
