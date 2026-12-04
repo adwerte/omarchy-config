@@ -5,3 +5,7 @@ import = [
   "./kanagawa_wave.toml"
 ]
 
+[keyboard]
+bindings = [
+  { key = "N", mods = "Control|Shift", action = "CreateNewWindow" },
+]
